@@ -1,3 +1,5 @@
+![Expense Tracker project banner](docs/project-banner.svg)
+
 # 💰 Expense Tracker — Project 2
 
 **DecodeLabs Python Programming | Industrial Training Kit | Batch 2026**
@@ -84,3 +86,7 @@ FINAL TOTAL: $170.00
 
 *Part of the DecodeLabs Industrial Training Kit — Batch 2026*
 🌎 [www.decodelabs.tech](https://www.decodelabs.tech) · ✉ decodelabs.tech@gmail.com
+
+
+---
+[More projects](https://github.com/muhammadzaid-ses) · [LinkedIn](https://www.linkedin.com/in/muhammad-zaid-8396353a8)
