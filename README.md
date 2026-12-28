@@ -6,6 +6,25 @@
 
 A command-line Expense Tracker built as part of the Python Developer track at DecodeLabs. This project focuses on **data accumulation and processing** — storing, updating, and calculating numerical data in real-time.
 
+## Project screens
+
+I entered $24.50, $8.75 and $12.00, then typed `quit`. The program counted three expenses and returned a total of $45.25.
+
+**Summary**
+
+[![The running total reaches $45.25 after three entries.](docs/screens/total.webp)](docs/screens/total.webp)
+
+<details>
+<summary>View the opening screen</summary>
+
+**First entry**
+
+[![The tracker asks for an amount or the word quit.](docs/screens/menu.webp)](docs/screens/menu.webp)
+
+</details>
+
+[Project page](https://muhammad-zaid-folio.workspace-620377.chatgpt.site/projects/expenses) · [More projects](https://muhammad-zaid-folio.workspace-620377.chatgpt.site/projects)
+
 ---
 
 ## 📌 Overview
